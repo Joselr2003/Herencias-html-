@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herencia con 5 clases e ingreso manual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ejemplo de Herencia con 5 clases</h1>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Selecciona una clase e ingresa los datos</h2>
+      <div class="row">
+        <label for="clase">Clase:</label>
+        <select id="clase">
+          <option value="">-- Seleccionar --</option>
+          <option value="Estudiante">Estudiante (Persona)</option>
+          <option value="Perro">Perro (Animal)</option>
+          <option value="Auto">Auto (Vehículo)</option>
+          <option value="Libro">Libro (Producto)</option>
+          <option value="Lavadora">Lavadora (Electrodoméstico)</option>
+        </select>
+      </div>
+
+      <form id="formulario"></form>
+
+      <div class="buttons">
+        <button id="crear" class="primary">Crear instancia</button>
+        <button id="limpiar">Limpiar todo</button>
+      </div>
+    </section>
+
+    <section id="resultado" class="grid"></section>
+  </main>
+
+  <footer>
+    <p>Ejemplo práctico de herencia con entrada manual (HTML, CSS y JS)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
